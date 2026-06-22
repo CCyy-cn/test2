@@ -1,0 +1,12 @@
+.el-main {
+	box-sizing: border-box;
+	padding: 74px 12px 10px;
+	overflow-x: hidden;
+	&::-webkit-scrollbar {
+		background-color: #f0f2f5;
+	}
+}
+.el-footer {
+	height: auto;
+	padding: 0;
+}
